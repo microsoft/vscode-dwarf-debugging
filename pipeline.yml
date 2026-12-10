@@ -24,6 +24,8 @@ extends:
       - name: dwarf-debugging
         ghCreateTag: false
         timeoutInMinutes: 120
+        # Node 24.14.1+ bundles npm 11.10+, which honors min-release-age in .npmrc
+        nodeVersion: 24.x
         buildSteps:
           - script: npm ci
             displayName: Install dependencies
